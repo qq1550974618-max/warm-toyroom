@@ -2,7 +2,11 @@
 
 在微缩玩具房里跑跳、变球、搬运玩具，和鲸鱼女仆同伴一起收集五枚星光。包含铁球与跷跷板、纸飞机、可驾驶的小火车，以及小屋里的台球杆解谜。
 
-**[下载 Windows 单文件试玩版](https://github.com/qq1550974618-max/warm-toyroom/releases/download/v30/WarmToyroom-V30-Windows.exe)** · **[在线试玩](https://v25.dafeiyugame.site/)**
+## [第一章测试版　下载即可试玩](https://github.com/qq1550974618-max/warm-toyroom/releases/download/v52-chapter1-test/WarmToyroom-V52-Chapter1-Windows.exe)
+
+Windows 64 位 · V52 · 单文件。下载后双击打开，即可从一楼玩到阁楼电饭煲 Boss 战。
+
+[V52 发布说明与校验值](https://github.com/qq1550974618-max/warm-toyroom/releases/tag/v52-chapter1-test) · [V30 网页试玩](https://v25.dafeiyugame.site/) · [历史 V30 下载](https://github.com/qq1550974618-max/warm-toyroom/releases/tag/v30)
 
 Windows 电脑只需下载上面的一个 `.exe` 文件，双击即可游玩，无需安装 Godot、下载源码或另放资源包。游戏设置会保存到电脑的用户目录。其他设备可以直接打开在线试玩。
 
