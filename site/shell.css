@@ -1,0 +1,46 @@
+:root {
+  color-scheme: dark;
+  font-family: "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif;
+  color: #fff0d7;
+  background: #201713;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(1rem, 4vw, 2.5rem);
+  background: radial-gradient(ellipse at 70% 5%, #9d6139 0%, transparent 56%),
+              linear-gradient(125deg, #2c2017, #1c1512 75%);
+}
+.card {
+  width: min(100%, 37rem);
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  border: 1px solid #8e7053;
+  border-radius: 1.35rem;
+  background: #302219;
+  box-shadow: 0 1.2rem 4rem #10090745;
+}
+h1 { margin: 0; font-size: clamp(2.15rem, 5vw, 3.5rem); line-height: 1.17; }
+.intro { margin: .95rem 0 1.65rem; color: #e3c8a3; font-size: 1.05rem; line-height: 1.7; }
+.chapter-download {
+  display: grid;
+  gap: .22rem;
+  padding: .95rem .5rem;
+  border: 1px solid #ffe3ab;
+  border-radius: .65rem;
+  background: linear-gradient(110deg, #f7cf8c, #efab65);
+  color: #352217;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 .22rem .8rem #180c0840;
+}
+.chapter-download strong { font-size: clamp(1rem, 3.8vw, 1.3rem); line-height: 1.45; }
+.chapter-download span { color: #573520; font-size: .87rem; line-height: 1.45; }
+.chapter-download:hover { background: #ffdaa2; }
+a:focus-visible { outline: 3px solid #fff4d8; outline-offset: 4px; }
+.start { margin: 1.05rem 0 .85rem; font-size: .94rem; line-height: 1.6; color: #e3c8a3; }
+.release { font-size: .9rem; color: #ebc28a; text-underline-offset: .19em; }
+@media (max-height: 440px) { main { padding-block: .65rem; } .card { padding-block: 1.15rem; } }

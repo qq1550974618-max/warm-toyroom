@@ -94,24 +94,3 @@ kbd:first-child { margin-left: 0; }
   .subtitle { margin-bottom:.8rem; }
   .controls { margin-top:.6rem; }
 }
-
-.chapter-download {
-  display: grid;
-  gap: .2rem;
-  margin: 0 0 1rem;
-  padding: .9rem 1.2rem;
-  border: 1px solid #ffe3ab;
-  border-radius: .65rem;
-  background: linear-gradient(110deg, #f7cf8c, #efab65);
-  color: #352217;
-  text-align: center;
-  text-decoration: none;
-  box-shadow: 0 .22rem .8rem #180c0840;
-}
-.chapter-download strong { font-size: clamp(1.03rem, 3.6vw, 1.28rem); line-height: 1.4; }
-.chapter-download span { color: #5a3824; font-size: .8rem; line-height: 1.4; }
-.chapter-download:hover { background: #ffdaa2; }
-.chapter-download:focus-visible { outline: 3px solid #fff4d8; outline-offset: 4px; }
-@media (orientation: landscape) and (max-height: 480px) {
-  .chapter-download { padding-block: .45rem; margin-bottom: .55rem; }
-}
