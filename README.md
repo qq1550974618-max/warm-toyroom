@@ -2,13 +2,19 @@
 
 和鲸鱼女仆同伴一起探索《暖光玩具房》。在书本和线轴间收集五颗星，解开阁楼机关，挑战电饭煲 Boss。拿到钥匙后，回到一楼放攻略书的蓝色平台，按 **E** 启动音乐盒，前往《玩具城堡攻城记》。
 
-## [下载 V56 Windows 试玩版](https://github.com/qq1550974618-max/warm-toyroom/releases/download/v52-chapter1-test/WarmToyroom-V52-Chapter1-Windows.exe)
+## [下载 V57 Windows 试玩版](https://github.com/qq1550974618-max/warm-toyroom/releases/download/v52-chapter1-test/WarmToyroom-V52-Chapter1-Windows.exe)
 
-Windows 64 位 · 单文件版 · 约 1,006 MiB。下载后双击即可开始。为保留原下载链接，文件名仍带有 V52，实际版本为 **V56**。
+Windows 64 位 · 单文件版 · 约 1,006 MiB。下载后双击即可开始。为保留原下载链接，文件名仍带有 V52，实际版本为 **V57**。
 
 本版包含第一章、第二章开场演出与城外草甸探索。第二章后续关卡仍在制作中。
 
 [游戏下载主页](https://v25.dafeiyugame.site/) · [版本说明与 SHA-256 校验值](https://github.com/qq1550974618-max/warm-toyroom/releases/tag/v52-chapter1-test)
+
+## V57 更新
+
+- 纸飞机拿走 60 秒后，起点会补一架新飞机。起点已有飞机时不会重复刷新。手里拿着、正在滑翔或停在对岸的飞机都会保留。
+- 启动八音盒后的过场音乐音量降低 20%，靠近八音盒时的提示旋律保持原音量。
+- 第二章开场结束后，屏幕中央会短暂显示“关卡未开启”，提示期间仍能走动。
 
 ## 操作
 
@@ -27,4 +33,4 @@ Windows 64 位 · 单文件版 · 约 1,006 MiB。下载后双击即可开始。
 
 ## 工程
 
-V56 的 Windows 试玩版通过上方链接分发。仓库中的 `game/` 为早期公开工程，`site/` 为下载主页。
+V57 的 Windows 试玩版通过上方链接分发。仓库中的 `game/` 为早期公开工程，`site/` 为下载主页。
